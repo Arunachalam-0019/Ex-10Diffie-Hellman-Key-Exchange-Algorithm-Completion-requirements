@@ -1,6 +1,6 @@
 # Ex-10Diffie-Hellman-Key-Exchange-Algorithm-Completion-requirements
 
-# Name: Joshna.M
+# Name: Arunachalam.M
 # Reference Number: 212225230019
 
 # Aim:
